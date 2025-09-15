@@ -10,8 +10,9 @@ Look for items using your basic knowledge of Git/Github. The provided repository
 6. Why there are no information about the books in the main branch? Which commit did that happen?
 7. How many branches are still active? What is their difference?
 8. Which dog picture did you find more cute? 
-6. What is the tag name for the commit where the readme was changed to how you read now?
+9. What is the commit hash number for the commit where the readme was changed to how you read it now?
+10. Who did inspire this particular exercise? 
+11. And sorry, this was a bit old, so you can see the books I am "currently" reading are actually from 2023. Which book I am reading right now, for real? 
 
 Please get as far as you can in answering the questions. 
 
-This exercise is inspired by [Eric Dunford's repository](https://github.com/edunford/git-scavenger-hunt)
